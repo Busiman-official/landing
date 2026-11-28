@@ -9,7 +9,7 @@ const PRODUCT: NavLink[] = [
   { key: "FeatureGST", label: "Billing and GST", note: "Sales, quotations, returns" },
   { key: "Inventory", label: "Inventory", note: "Batches, barcodes, serials" },
   { key: "Purchases", label: "Purchases and suppliers", note: "Orders, receiving, dues" },
-  { key: "FeatureAttendance", label: "Attendance", note: "Phone, Wi-Fi, fingerprint gate" },
+  { key: "FeatureAttendance", label: "Attendance", note: "Phone, desktop, fingerprint gate" },
   { key: "FeatShifts", label: "Shifts and overtime", note: "Rosters, changes, approvals" },
   { key: "Payroll", label: "Payroll", note: "Payslips, advances, cash floats" },
   { key: "ServiceMgmt", label: "Service and repairs", note: "Jobs, parts, signatures" },

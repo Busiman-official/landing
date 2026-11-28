@@ -26,7 +26,7 @@ const MODS: DeskModule[] = [
   { name: "Purchases", h: ["Order", "Supplier", "Status"], rows: [["PO-01", "Supplier A", "Sent"], ["PO-02", "Supplier B", "Received"], ["PO-03", "Supplier A", "Draft"]] },
   { name: "Sales", h: ["Bill", "Customer", "Amount (₹)"], rows: [["B-101", "Walk-in", "200.00"], ["B-102", "Sharma Traders", "650.00"], ["B-103", "Walk-in", "150.00"]] },
   { name: "Shifts", h: ["Employee", "Shift", "Request"], rows: [["Anita", "Morning", "None"], ["Ravi", "Evening", "Swap asked"], ["Meena", "Morning", "None"]] },
-  { name: "Wi-Fi", h: ["Network", "Branch", "Check-in"], rows: [["Shop-WiFi", "Branch A", "Allowed"], ["Store-2", "Branch B", "Allowed"], ["Guest", "Branch A", "Not allowed"]] },
+  { name: "Wi-Fi", h: ["Network", "Branch", "Check-in"], rows: [["Office-WiFi", "Branch A", "Allowed"], ["Store-2", "Branch B", "Allowed"], ["Guest", "Branch A", "Not allowed"]] },
 ];
 
 const AREAS = [
@@ -44,7 +44,7 @@ const FAQ = [
   { q: "What is the desktop app for?", a: "Back-office work: attendance, calendar, employees, inventory, purchases, sales, shifts and Wi-Fi." },
   { q: "Is it the same as the Android app?", a: "No. The Android app is the main product. The desktop app covers a set of back-office areas and is not a copy of the phone app." },
   { q: "Which roles can use it?", a: "Admin, HR, Manager and Employee, each with the access their role allows." },
-  { q: "Can I manage Wi-Fi check-in from it?", a: "Yes. Wi-Fi is one of the desktop areas, for the networks allowed for check-in." },
+  { q: "Can I manage Wi-Fi check-in from it?", a: "Yes. Wi-Fi is one of the desktop areas, for the office networks allowed for check-in on the desktop app. HR or Admin manages the list. The phone does not use it." },
 ];
 
 export default function Page() {

@@ -139,7 +139,7 @@ export default function Page() {
           <div className={s.rel}>
             <Link href={r("FeatureAttendance")}>
               <b>Attendance</b>
-              <p>Phone, Wi-Fi and fingerprint gate check-in that feeds shifts.</p>
+              <p>Phone, desktop and fingerprint gate check-in that feeds shifts.</p>
             </Link>
             <Link href={r("Payroll")}>
               <b>Payroll</b>

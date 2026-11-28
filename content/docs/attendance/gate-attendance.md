@@ -1,35 +1,52 @@
 ---
 title: "Gate Devices & Office Verification"
-description: "Two ways Busiman confirms someone is physically at the office, without them doing anything extra."
+description: "How Busiman confirms someone is physically at the office: the Bluetooth gate for phones, the office network check on desktop, and the fingerprint gate."
 status: "partial"
 platform: "both"
 ---
 
-Both of these exist to answer the same question — "is this person actually here?" — without turning attendance into a chore. They're optional, and a company can use either, both, or neither.
+These exist to answer one question, "is this person actually here?", without turning attendance into a chore. A company can use any of them, all of them, or none.
 
-## The office network check (desktop as a verification point)
+## Phone check-in at the gate (Bluetooth)
 
-Any desktop app on the office Wi-Fi can act as a **proxy** — a small local presence that phones on the same network can reach. This is what [self check-in](/docs/attendance/self-attendance) means by "network-verified": the phone tried to reach a registered office computer on the local network at the moment of check-in, and succeeded.
+A gate device by the door gives out a code that changes every minute. The phone hears it only at very short range, about half a metre, and sends it to Busiman, which confirms the code came from one of your gates.
 
-Set this up from **Settings → Devices → This Computer** on the desktop app (requires the "proxy" permission, granted per-employee by an Admin). Turning it on starts a small local server; anyone on the same office network checking in will verify against it automatically — nobody needs to do anything on the phone side.
+- The app listens only while its **Home** screen is open.
+- When it hears a fresh code, it checks the person in or out by itself. On Android a notice says "Marked automatically at the office gate".
+- It needs internet. Bluetooth check-in does not work offline.
 
-**Settings → Devices → Registry** (Admin only) shows every device — proxy computers and gate beacons — registered to your account.
+Admins add gates in the mobile app under **Profile > Company > Gate devices**.
 
-## Gate beacon (automatic check-in)
+If the phone cannot hear the gate, a branch that has a gate refuses the punch, unless the employee is allowed to check in without the office network. A branch with no gate at all treats every phone check-in as a [remote request](/docs/attendance/remote-attendance) that a manager approves.
 
-For offices with a dedicated entrance, Busiman supports a small Bluetooth beacon device (registered the same way, via **Settings → Devices → Registry**) mounted near the door. When an employee's phone comes within range:
+## Desktop check-in on the office network
 
-1. The app detects the beacon in the background — no need to open Busiman.
-2. It checks in (or out) automatically, tagged with that gate's ID.
-3. A short voice confirmation plays, so there's feedback without needing to look at the screen.
+On the **desktop app**, check-in works when the computer is on an office Wi-Fi or cable network that HR or Admin has approved. The app reports the network name, and Busiman checks it against the approved list. Set the list up on desktop under **Settings > Attendance**. This is for the desktop app only. Phones no longer use Wi-Fi to prove they are at the office.
 
-To avoid duplicate triggers from someone lingering near the door, there's a short cooldown before the same gate can trigger another check-in.
+## Fingerprint gate
 
-> **Warning:** This needs a development-grade native build of the app — it isn't available through Expo Go, and requires Bluetooth permission granted on the phone. If your team is on a standard app-store build, confirm with your admin whether gate hardware is deployed before relying on it.
+A fingerprint gate is a small device with a sensor. The fingerprint stays inside the sensor. Busiman keeps only a slot number against the employee's name. An Admin enrols each person from the app, with a consent tick-box, and one finger toggles IN and OUT. Each gate holds 300 fingers (up to 2 per person), and each gate needs its own enrolment.
+
+The newer gate keeps scans while the internet is down and sends them when it reconnects. This is early access, and there is no screen in the app yet to review scans that were rejected.
+
+## Fingerprint gate: when the internet drops
+
+The fingerprint gate (the newer model) keeps the scan if it cannot reach Busiman. When it is back online it sends what it saved, oldest first, and Busiman records each scan once, at the time it really happened, even if the gate sends the same scan twice.
+
+Only an **Admin** can look at these scans. Open **Settings → Gate devices**, choose **Offline scans and gate clock** on the gate's card, and you will see:
+
+- **Offline scans.** Each scan is marked Accepted, Refused or Sent again, and you can filter by date and by status. A scan can be refused if, for example, the finger was removed from the gate meanwhile, the employee became inactive, or the attendance rules did not allow it.
+- **For a refused scan** you can **Try again** (checks the rules once more), **Mark manually** (records it at its own time as you, with your reason saved on the attendance record), or **Dismiss** it with a reason. Nothing is deleted, so the list keeps a record of who did what.
+- **Gate clock.** The gate's time next to Busiman's time, with a plain warning if the gate is more than 2 minutes off. Admins get a notification when a gate's clock is that far off, and when offline scans were refused (at most once an hour per gate).
+
+> **Note:** The gate's clock cannot be set from the app screen yet. If it is wrong, restart the gate with its Wi-Fi on so it sets its own time. Managers get the notifications for their branch's gate but cannot open these screens.
+
+> **Note:** This depends on the gate running its latest software (version 1.3.0 or newer). Older gates do not save scans offline. Confirm with your Busiman contact that your gate and server are updated before relying on it.
 
 ## Which one should you use?
 
-- Just want check-in to be effortless when someone's connected to office Wi-Fi? The **network check** alone is enough, and needs no extra hardware.
-- Have a single, controlled entrance and want check-in to happen without anyone touching their phone? Add a **gate beacon** there.
+- Many people arriving at once, or a single entrance? A **fingerprint gate** or a **phone gate** at the door.
+- Office staff on PCs? The **desktop office-network check**.
+- Nothing at the door? Staff use [remote attendance](/docs/attendance/remote-attendance), and a manager or [Attendance Officer](/docs/attendance/attendance-officer) approves.
 
-Either way, when neither is available, [remote attendance](/docs/attendance/remote-attendance) is always the fallback — nobody gets stuck unable to check in.
+> **Warning:** Gate check-in needs a recent build of the app with Bluetooth permission granted on the phone. If your team is on an older build, ask your admin whether gate devices are set up before relying on them.

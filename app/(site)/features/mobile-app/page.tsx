@@ -21,7 +21,7 @@ export const metadata = pageMetadata({
 
 const SCREENS: AppScreen[] = [
   { name: "Bill", bar: "New sale", title: "Counter bill", rows: [["Notebook × 2", "120.00"], ["Pen box × 1", "80.00"]], totA: "Total (₹)", totB: "200.00", act: "Take payment" },
-  { name: "Punch", bar: "Attendance", title: "Good morning, Anita", rows: [["Shift", "Morning"], ["Last punch", "Out, yesterday"], ["Wi-Fi", "Shop network"]], totA: "Today", totB: "Not in yet", act: "Check in" },
+  { name: "Punch", bar: "Attendance", title: "Good morning, Anita", rows: [["Shift", "Morning"], ["Last punch", "Out, yesterday"], ["Gate", "Office gate"]], totA: "Today", totB: "Not in yet", act: "Check in" },
   { name: "Stock", bar: "Scan", title: "Barcode scan", rows: [["Item", "Steel bottle"], ["Location", "Shelf 2"], ["Counted", "14"]], totA: "On record", totB: "15", act: "Save count" },
   { name: "Calls", bar: "Phone", title: "Recent calls", rows: [["Incoming", "Sharma Traders"], ["Outgoing", "Supplier desk"], ["Team call", "Ext. 102"]], totA: "Caller ID", totB: "Company number", act: "Open dial pad" },
   { name: "Jobs", bar: "Service", title: "Job SR-102", rows: [["Fault", "Fan not spinning"], ["Part request", "Approved"], ["Signature", "Captured"]], totA: "Status", totB: "Awaiting payment", act: "Collect payment" },

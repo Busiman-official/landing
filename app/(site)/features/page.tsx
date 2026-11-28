@@ -42,7 +42,7 @@ const groups: Group[] = [
     title: "Run your team without a register",
     blurb: "Attendance, shifts and pay from the same punch.",
     items: [
-      { title: "Attendance", body: "Phone check-in, shop Wi-Fi, or a fingerprint device at the gate.", key: "FeatureAttendance", img: "/img/fingerprint-scan.jpg", alt: "A fingerprint scanner", go: "Attendance" },
+      { title: "Attendance", body: "Phone check-in, desktop check-in on the office network, or a fingerprint device at the gate.", key: "FeatureAttendance", img: "/img/fingerprint-scan.jpg", alt: "A fingerprint scanner", go: "Attendance" },
       { title: "Shifts and overtime", body: "Rosters, change requests with approvals, breaks, holidays and overtime.", key: "FeatShifts", img: "/img/team-india.jpg", alt: "A team of colleagues talking together in an office", go: "Shifts" },
       { title: "Payroll", body: "Payslips built from real attendance, plus advances and field cash floats.", key: "Payroll", img: "/img/rupee-cash-2.jpg", alt: "A man counting rupee notes at a market", go: "Payroll" },
     ],

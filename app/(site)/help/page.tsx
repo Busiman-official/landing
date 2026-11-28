@@ -20,7 +20,7 @@ export const metadata = pageMetadata({
 const TOPICS: { num: string; title: string; body: string; link: RouteKey; go: string }[] = [
   { num: "01", title: "Billing and GST", body: "Bills, quotations, returns and the tax split by state.", link: "GuideGST", go: "Read the guide" },
   { num: "02", title: "Inventory", body: "Products, batches, barcode scan and stock counts.", link: "GuideInventory", go: "Read the guide" },
-  { num: "03", title: "Attendance", body: "Phone, Wi-Fi and fingerprint gate check-in.", link: "Article", go: "Read the guide" },
+  { num: "03", title: "Attendance", body: "Phone, desktop and fingerprint gate check-in.", link: "Article", go: "Read the guide" },
   { num: "04", title: "Payroll", body: "Payslips, advances and overtime from real punches.", link: "GuidePayroll", go: "Read the guide" },
   { num: "05", title: "Service", body: "Service reports, technicians, parts and customer signature.", link: "ServiceMgmt", go: "See the feature" },
   { num: "06", title: "Calling", body: "Calls on your company number, extensions and the wallet.", link: "Calling", go: "See the feature" },

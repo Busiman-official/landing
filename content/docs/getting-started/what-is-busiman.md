@@ -5,7 +5,7 @@ status: "live"
 platform: "both"
 ---
 
-Busiman is a free app for running the day-to-day of an office: who's in today, who called about what, what's on the shelf, and what's owed to or by whom.
+Busiman is an app for running the day-to-day of an office: who's in today, who called about what, what's on the shelf, and what's owed to or by whom. You can start on a free plan and move to a paid plan when you want more (see the Pricing page).
 
 It comes in two parts that share the same account and the same data:
 
@@ -21,8 +21,8 @@ Not every module is available on both apps yet. This matters, so here's the hone
 | Attendance | ✅ | ✅ |
 | Inventory | — | ✅ |
 | Service Reports | ✅ | ✅ |
-| Sales | ✅ | Coming soon |
-| Purchases | ✅ | Coming soon |
+| Sales | ✅ | ✅ |
+| Purchases | ✅ | ✅ |
 | Call Management | — | ✅ |
 | Calendar | ✅ | — |
 | Employees & HR | ✅ | ✅ |

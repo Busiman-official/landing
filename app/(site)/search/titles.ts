@@ -14,7 +14,7 @@ const TITLES: Record<RouteKey, [title: string, desc: string]> = {
   About: ["About Busiman", "Who Busiman is for and what it does."],
   Security: ["Security", "How company data is kept separate and who can see what."],
   FeatureGST: ["Billing and GST", "Invoices with CGST and SGST, or IGST for other-state sales."],
-  FeatureAttendance: ["Attendance", "Phone, shop Wi-Fi and fingerprint gate check-in."],
+  FeatureAttendance: ["Attendance", "Phone, desktop, fingerprint gate and face kiosk (early access) check-in."],
   FeatShifts: ["Shifts", "Shift assignments, change requests, breaks and notifications."],
   FeatMultiBranch: ["Multi-branch", "Branches, branch payment methods and multi-branch stock."],
   FeatMobileApp: ["Android app", "The main Busiman app for owners and staff."],

@@ -137,7 +137,7 @@ export default function AttendanceSheetPage() {
         eyebrow="Before you print"
         heading="Or let the phone keep the sheet."
         cards={[
-          { h: "Phone check-in and out", p: "Staff check in and out from the phone, or on the shop Wi-Fi." },
+          { h: "Phone check-in and out", p: "Staff check in and out from the phone, with a manager approving remote check-ins, or on the desktop app." },
           { h: "Fingerprint gate device", p: "A gate device records attendance, with templates kept on the sensor." },
           { h: "Shifts and holidays", p: "Shifts, breaks, overtime, holidays and a calendar sit in the same app." },
         ]}
@@ -155,7 +155,7 @@ export default function AttendanceSheetPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Who marks the days</td><td>You, by hand</td><td>Staff check in and out on the phone, Wi-Fi or a fingerprint gate device</td></tr>
+                <tr><td>Who marks the days</td><td>You, by hand</td><td>Staff check in and out on the phone, the desktop app or a fingerprint gate device</td></tr>
                 <tr><td>Holidays</td><td>Press a date</td><td>Holidays and a calendar in the app</td></tr>
                 <tr><td>Pay</td><td>Not worked out here</td><td>Payroll runs from attendance</td></tr>
               </tbody>
@@ -168,7 +168,7 @@ export default function AttendanceSheetPage() {
       <Explore
         heading="More free tools and pages."
         items={[
-          { href: r("FeatureAttendance"), title: "Attendance in Busiman", sub: "Phone, Wi-Fi and fingerprint attendance" },
+          { href: r("FeatureAttendance"), title: "Attendance in Busiman", sub: "Phone, desktop and fingerprint attendance" },
           { href: r("ToolOvertime"), title: "Overtime calculator", sub: "Hours times rate times multiplier" },
           { href: r("TplSalarySlip"), title: "Salary slip format", sub: "A blank slip you can fill and print" },
           { href: r("GuidePayroll"), title: "Payroll guide", sub: "From attendance to a payslip, in plain steps" },
@@ -185,7 +185,7 @@ export default function AttendanceSheetPage() {
           <div className="stack" style={{ gap: 20 }}>
             <h2 className="d2">Skip the sheet, punch from the phone.</h2>
             <p className="lead">
-              Busiman records check-in and check-out from the phone, shop Wi-Fi or a fingerprint gate device, and payroll
+              Busiman records check-in and check-out from the phone, the desktop app or a fingerprint gate device, and payroll
               runs from attendance.
             </p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>

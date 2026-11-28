@@ -47,7 +47,7 @@ export const SETUPS: Setup[] = [
       line: "The same jobs, written once.",
       points: [
         "GST bills made on the phone or desktop",
-        "Attendance by fingerprint, phone or shop Wi-Fi",
+        "Attendance by fingerprint gate, phone or desktop",
         "Stock that moves when a bill is made",
         "Payroll built from the real punches",
       ],
@@ -56,7 +56,7 @@ export const SETUPS: Setup[] = [
     rows: [
       ["Making a GST bill", "Sales, quotations, orders and returns, with the tax split shown on the invoice.", "Does the tax split come out on its own?"],
       ["Knowing what is in stock", "Stock changes when you bill or receive goods. Batches, locations and serial counts are supported.", "Who updates the sheet, and when?"],
-      ["Marking who came in", "Fingerprint at the gate, or phone and Wi-Fi check-in.", "How do you catch a proxy mark?"],
+      ["Marking who came in", "Fingerprint at the gate, or phone and desktop check-in.", "How do you catch a proxy mark?"],
       ["Working out salary", "Payroll uses the punches, shifts, overtime and advances already recorded.", "How many hours does month end take?"],
       ["Sharing the numbers", "Admin, HR, manager and employee roles, so each person sees their own part.", "Who else can open the register?"],
     ],
@@ -72,7 +72,7 @@ export const SETUPS: Setup[] = [
     faq: [
       { q: "Do I have to give up my sheets on day one?", a: "No. Start with billing or attendance alone and move the rest when you are ready." },
       { q: "Can I bring my customer and item lists across?", a: "Talk to us about your sheets. We will say honestly what can be brought across before you commit." },
-      { q: "Does it work without the fingerprint device?", a: "Yes. Staff can check in from the phone and your shop Wi-Fi." },
+      { q: "Does it work without the fingerprint device?", a: "Yes. Staff can check in from the phone, but without a gate device every phone check-in is a request a manager approves. The desktop app can also check in on your office network." },
       { q: "Is Busiman free?", a: "You can start free with your email. Talk to us about paid plans." },
     ],
     next: { key: "CmpSeparate", label: "Using a different app for each job?" },
@@ -155,7 +155,7 @@ export const SETUPS: Setup[] = [
       line: "Billing, plus the people side.",
       points: [
         "GST billing, stock and purchases",
-        "Fingerprint, phone and Wi-Fi attendance",
+        "Fingerprint gate, phone and desktop attendance",
         "Payroll from real punches",
         "Calls in and out on your company number",
       ],
@@ -163,7 +163,7 @@ export const SETUPS: Setup[] = [
     askHeads: ["When the shop grows", "In Busiman", "Ask about your app"],
     rows: [
       ["Billing and stock", "GST billing with sales, quotations, orders and returns. Stock by batch, location and serial.", "Does it cover the tax split you print?"],
-      ["Staff attendance", "Gate device, phone or shop Wi-Fi, with shifts and overtime.", "Is attendance part of the same app?"],
+      ["Staff attendance", "Gate device, phone or desktop, with shifts and overtime.", "Is attendance part of the same app?"],
       ["Payroll", "Payslips from real attendance, with advances.", "Does salary read your attendance?"],
       ["Service and repair jobs", "Jobs with parts approval, a customer signature and payment.", "Can you run a job sheet here?"],
       ["Calling customers", "Calls on the company number with a prepaid wallet and call history.", "Do calls land in the customer record?"],
@@ -263,7 +263,7 @@ export const SETUPS: Setup[] = [
       name: "Busiman",
       line: "People and the work they do.",
       points: [
-        "Fingerprint, phone and Wi-Fi attendance",
+        "Fingerprint gate, phone and desktop attendance",
         "Shifts, overtime and payroll",
         "Billing, stock and service jobs",
         "Admin, HR, manager and employee roles",
@@ -271,7 +271,7 @@ export const SETUPS: Setup[] = [
     },
     askHeads: ["Part of running people", "In Busiman", "Ask about your HR tool"],
     rows: [
-      ["Marking attendance", "Gate fingerprint device, or phone and shop Wi-Fi. Templates stay on the sensor.", "How does a gate punch get in?"],
+      ["Marking attendance", "Gate fingerprint device, or phone and desktop. Templates stay on the sensor.", "How does a gate punch get in?"],
       ["Shifts and overtime", "Shifts with overtime counted from the punches, in Indian time.", "Does overtime come from real punches?"],
       ["Payslips", "Payslips built from attendance, with advances.", "How do advances show on a slip?"],
       ["Who did what", "Billing, stock and jobs sit in the same record as the people.", "Can you see a person's sales and jobs?"],
@@ -289,7 +289,7 @@ export const SETUPS: Setup[] = [
     faq: [
       { q: "Does Busiman replace an HR system?", a: "For attendance, shifts, overtime and payroll, yes. Ask us about anything beyond those." },
       { q: "Where are fingerprints stored?", a: "Templates live on the sensor. The server holds only a slot-to-employee map." },
-      { q: "Do I need the fingerprint device?", a: "No. Staff can check in from the phone and your shop Wi-Fi." },
+      { q: "Do I need the fingerprint device?", a: "Not strictly. Staff can check in from the phone, but without a gate device every phone check-in is a request a manager approves. The desktop app can also check in on your office network." },
       { q: "Is Busiman free?", a: "You can start free with your email. Talk to us about paid plans." },
     ],
     next: { key: "CmpPaper", label: "Still on paper and sheets?" },

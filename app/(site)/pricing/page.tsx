@@ -18,7 +18,7 @@ const FAQ = [
   { q: "How much is the paid plan?", a: "Talk to us for current pricing. Write to team@busiman.org or call 7500673358." },
   { q: "How does the calling wallet work?", a: "Calling runs on a prepaid wallet with limits per company, so the cost stays visible." },
   { q: "Where do I ask about changing plans?", a: "Write to team@busiman.org or call 7500673358." },
-  { q: "Do I need to buy the fingerprint device?", a: "Only if you want a gate punch. Phone and Wi-Fi check-in need no hardware." },
+  { q: "Do I need to buy the fingerprint device?", a: "Only if you want a gate punch. A gate device is also how the phone proves it is at the office. Without one, every phone check-in is a remote request that a manager approves." },
 ];
 
 const STEPS = [

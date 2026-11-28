@@ -61,7 +61,7 @@ const ROWS: MailtoField[][] = [
 const COVERS = [
   ["Billing and GST", "Counters, quotations, returns, customers"],
   ["Inventory and purchases", "Stock, barcodes, purchase orders, suppliers"],
-  ["Attendance and shifts", "Phone, Wi-Fi and fingerprint gate check-in"],
+  ["Attendance and shifts", "Phone, desktop and fingerprint gate check-in"],
   ["Payroll", "Runs from attendance, payslips, advances"],
   ["Service and repairs", "Service reports, parts requests, signatures"],
   ["Outsourcing", "Vendor orders, payments, reminders"],

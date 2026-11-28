@@ -41,7 +41,7 @@ const TRUST = [
 ];
 
 const FAQ = [
-  { q: "Do I need the fingerprint device?", a: "No. Staff can check in from the phone and your shop Wi-Fi. The device is for gates where you want a touch-and-go punch." },
+  { q: "Do I need the fingerprint device?", a: "Not strictly. At the office, the phone confirms it is next to your gate device. Without a gate device, every phone check-in is a request that a manager approves. The fingerprint device is for gates where you want a touch-and-go punch." },
   { q: "How does GST work?", a: "Sales and purchases handle GST by state, and invoices show the tax split." },
   { q: "Can I make and take calls in it?", a: "Yes. Calls go in and out through the app on your company number, and each one lands in a call history." },
   { q: "Does it work for several branches?", a: "Yes. Branches, teams and roles live inside one company, with stock and payments tracked per branch." },
@@ -148,7 +148,7 @@ export default function HomePage() {
             <div className="stack">
               <span className="eyebrow lt">Attendance that is hard to fake</span>
               <h2 className="d2">One touch at the gate. Payroll already knows.</h2>
-              <p className="lead">A small fingerprint device at your door, or check-in from the phone and your shop Wi-Fi. Every punch feeds shifts, overtime and the payslip. Fewer buddy punches, no paper register.</p>
+              <p className="lead">A small fingerprint device at your door, or check-in from the phone, with a manager approving remote check-ins. Every punch feeds shifts, overtime and the payslip. Fewer buddy punches, no paper register.</p>
               <Link href={r("FeatureAttendance")} style={{ color: "var(--amber)", fontWeight: 600 }}>See how attendance works →</Link>
             </div>
             <Photo

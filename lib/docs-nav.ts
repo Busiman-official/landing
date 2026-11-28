@@ -34,6 +34,8 @@ export const docsNav: DocsNavCategory[] = [
       { slug: "gate-attendance", title: "Gate Devices & Office Verification" },
       { slug: "shifts", title: "Shifts" },
       { slug: "attendance-history", title: "History & Reports" },
+      { slug: "attendance-officer", title: "Attendance Officer & Manual Marking" },
+      { slug: "face-kiosk", title: "Face Kiosk (Early Access)" },
     ],
   },
   {

@@ -15,7 +15,7 @@ const DESC =
 export const metadata = pageMetadata({ title: TITLE, description: DESC, path: PATH });
 
 const STEPS = [
-  ["Staff check in", "By phone, over the shop Wi-Fi or at a fingerprint gate."],
+  ["Staff check in", "By phone, on the desktop app or at a fingerprint gate."],
   ["Shifts and breaks", "Assign shifts, handle change requests and note breaks and holidays."],
   ["Overtime is counted", "Time beyond the shift is recorded as overtime."],
   ["Payroll runs from attendance", "Salary setup plus attendance gives the run. Joining and leaving are prorated."],
@@ -24,7 +24,7 @@ const STEPS = [
 
 const METHODS = [
   ["/img/phone-billing.jpg", "A shopkeeper using a smartphone among shoe boxes", "center 30%", "Phone", "Check in and out from the app. Good for field staff and small teams."],
-  ["/img/kirana-store-interior.jpg", "Inside a busy grocery shop", "center 30%", "Wi-Fi", "Staff check in when they are on your allowed shop networks. You manage the list."],
+  ["/img/kirana-store-interior.jpg", "Inside a busy grocery shop", "center 30%", "Desktop", "On the desktop app, check-in works only on the office networks you approve. HR or Admin manages the list."],
   ["/img/fingerprint-scan.jpg", "A fingerprint scanner mounted on a wall", "center 40%", "Fingerprint gate", "Fingerprints stay on the sensor. Busiman keeps only which slot belongs to which employee."],
 ];
 
@@ -35,7 +35,7 @@ const SAVES = [
 ];
 
 const FAQ = [
-  { q: "How can staff check in?", a: "From their phone, over the shop Wi-Fi, or at a fingerprint gate device." },
+  { q: "How can staff check in?", a: "From their phone, on the desktop app over your office network, or at a fingerprint gate device." },
   { q: "Does overtime reach payroll?", a: "Yes. Overtime is recorded and feeds the payroll run." },
   { q: "Can I give a salary advance and recover it?", a: "Yes. Advances are recorded, staff can see theirs under my advances, and they can be recovered through payroll." },
   { q: "Can staff see their own payslip?", a: "Yes. Each employee sees their own payslip in the app." },

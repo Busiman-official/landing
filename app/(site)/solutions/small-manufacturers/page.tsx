@@ -33,14 +33,14 @@ const DEEP = [
   { tag: "Stock", h: "Batches, locations, barcode scan", li: ["Products, variants and categories.", "Batches and locations, so you know which lot is where.", "Add stock, see every movement in the ledger.", "Stock counts, including serial scans."] },
   { tag: "Purchases", h: "Suppliers and purchase orders", li: ["Purchase orders, receive and complete.", "Purchase returns when goods come back.", "A supplier master with an audit log of changes."] },
   { tag: "Outsourcing", h: "Orders to outside vendors", li: ["Orders with billing lines and payments.", "A vendor master and overdue-order reminders.", "PDF reports you can share."] },
-  { tag: "Kits and staff", h: "Per-employee kits, attendance, payroll", li: ["Give each employee a kit of stock and tools.", "Phone, Wi-Fi or fingerprint-gate attendance.", "Payroll runs from attendance, with payslips."] },
+  { tag: "Kits and staff", h: "Per-employee kits, attendance, payroll", li: ["Give each employee a kit of stock and tools.", "Phone, desktop or fingerprint-gate attendance.", "Payroll runs from attendance, with payslips."] },
 ];
 
 const LINKS = [
   ["Inventory and barcodes", "Batches, locations and stock counts.", "Inventory"],
   ["Purchases and suppliers", "Purchase orders and the supplier master.", "Purchases"],
   ["Outsourcing", "Orders to outside vendors and their payments.", "FeatOutsourcing"],
-  ["Attendance", "Phone, Wi-Fi and fingerprint-gate check-in.", "FeatureAttendance"],
+  ["Attendance", "Phone, desktop and fingerprint-gate check-in.", "FeatureAttendance"],
   ["Payroll", "Runs from attendance, with payslips and advances.", "Payroll"],
   ["Guide: set up inventory", "Step by step, from products to the ledger.", "GuideInventory"],
 ] as const;

@@ -104,7 +104,7 @@ export default function PayrollPage() {
             <div className="card"><h3>Field cash floats</h3><p>Give field staff a cash float that is recoverable. If it is unaccounted, it can be deducted in payroll.</p></div>
             <div className="card"><h3>Audit trail</h3><p>See who changed what in a run, so every number can be explained.</p></div>
             <div className="card"><h3>Role-based access</h3><p>Admin and HR handle payroll. Employees only see their own payslip and advances.</p></div>
-            <div className="card dark"><h3>Built on attendance</h3><p>Phone, shop Wi-Fi or fingerprint gate punches all end up in the same run.</p></div>
+            <div className="card dark"><h3>Built on attendance</h3><p>Phone, desktop or fingerprint gate punches all end up in the same run.</p></div>
           </div>
         </div>
       </div>
@@ -116,7 +116,7 @@ export default function PayrollPage() {
             <h2 className="d2">Related modules.</h2>
           </div>
           <div className="g3">
-            <Link className={`card ${s.rel}`} href={r("FeatureAttendance")}><h3>Attendance</h3><p>Phone, Wi-Fi and fingerprint gate punches, shifts and overtime.</p><span className={s.go}>See attendance</span></Link>
+            <Link className={`card ${s.rel}`} href={r("FeatureAttendance")}><h3>Attendance</h3><p>Phone, desktop and fingerprint gate punches, shifts and overtime.</p><span className={s.go}>See attendance</span></Link>
             <Link className={`card ${s.rel}`} href={r("ServiceMgmt")}><h3>Service management</h3><p>Field work, technician kits and the cash staff carry.</p><span className={s.go}>See service</span></Link>
             <Link className={`card ${s.rel}`} href={r("SalarySlip")}><h3>Salary slip generator</h3><p>A free tool to make a simple slip in your browser.</p><span className={s.go}>Try the tool</span></Link>
           </div>

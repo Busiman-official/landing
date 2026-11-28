@@ -42,7 +42,7 @@ const JOBS: Job[] = [
   {
     name: "Staff",
     title: "Start with staff",
-    text: "Record attendance by phone, Wi-Fi or fingerprint gate, then run payroll from it.",
+    text: "Record attendance by phone, desktop or fingerprint gate, then run payroll from it.",
     cta: "See attendance",
     href: "FeatureAttendance",
     mods: [

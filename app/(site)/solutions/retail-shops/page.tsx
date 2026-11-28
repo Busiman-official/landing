@@ -34,7 +34,7 @@ const MODULES = [
   ["Inventory and barcodes", "Products, variants, batches and locations, with barcode scan and stock counts.", "Inventory"],
   ["Purchases and suppliers", "Purchase orders, receiving goods and a supplier master.", "Purchases"],
   ["Online storefront", "A storefront at yourshop.busiman.org for your own company.", "OnlineStore"],
-  ["Attendance and shifts", "Phone or shop Wi-Fi check-in, and shifts for counter staff.", "FeatureAttendance"],
+  ["Attendance and shifts", "Phone or desktop check-in, and shifts for counter staff.", "FeatureAttendance"],
   ["Payroll", "Salaries run from attendance, with payslips.", "Payroll"],
 ] as const;
 
@@ -43,7 +43,7 @@ const FAQ = [
   { q: "Can I track customers who owe me money?", a: "Yes. Customers have an overdue list, so you know who to follow up with." },
   { q: "Can I run more than one shop?", a: "Yes. Branches sit under one company, and stock can be held across them." },
   { q: "Can I sell online as well?", a: "Yes. Each company gets an online storefront at yourshop.busiman.org." },
-  { q: "Can my staff check in from the shop?", a: "Yes. Staff can check in from their phone or over the shop Wi-Fi." },
+  { q: "Can my staff check in from the shop?", a: "Yes. Staff can check in from their phone, and a manager approves remote check-ins. A gate device lets the phone confirm it is at the shop." },
 ];
 
 export default function Page() {

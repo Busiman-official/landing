@@ -29,7 +29,7 @@ const sections: GuideSection[] = [
     blocks: [
       {
         t: "p",
-        text: "Staff check in by phone, over the shop Wi-Fi or at a fingerprint gate. Shifts, breaks, holidays and overtime are recorded as the month goes on, so the run starts from a real record.",
+        text: "Staff check in by phone, on the desktop app or at a fingerprint gate. Shifts, breaks, holidays and overtime are recorded as the month goes on, so the run starts from a real record.",
       },
       {
         t: "callout",
@@ -123,7 +123,7 @@ export default function Page() {
       faq={faq}
       related={[
         { href: r("Payroll"), kind: "Feature", title: "Payroll", text: "Runs, payslips and advances." },
-        { href: r("FeatureAttendance"), kind: "Feature", title: "Attendance", text: "Phone, Wi-Fi and fingerprint gate." },
+        { href: r("FeatureAttendance"), kind: "Feature", title: "Attendance", text: "Phone, desktop and fingerprint gate." },
         { href: r("SalarySlip"), kind: "Free tool", title: "Salary slip generator", text: "Make a sample payslip." },
       ]}
     />

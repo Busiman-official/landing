@@ -116,7 +116,7 @@ export default function ServiceManagementPage() {
           </div>
           <div className="g3">
             <Link className={`card ${s.rel}`} href={r("Payroll")}><h3>Payroll</h3><p>Field cash floats and advances for your technicians.</p><span className={s.go}>See payroll</span></Link>
-            <Link className={`card ${s.rel}`} href={r("FeatureAttendance")}><h3>Attendance</h3><p>Know who is on duty, from phone, Wi-Fi or a gate device.</p><span className={s.go}>See attendance</span></Link>
+            <Link className={`card ${s.rel}`} href={r("FeatureAttendance")}><h3>Attendance</h3><p>Know who is on duty, from the phone, the desktop app or a gate device.</p><span className={s.go}>See attendance</span></Link>
             <Link className={`card ${s.rel}`} href={r("FeatureGST")}><h3>GST billing</h3><p>Bills with GST handled by state.</p><span className={s.go}>See GST billing</span></Link>
           </div>
         </div>

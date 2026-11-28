@@ -18,7 +18,7 @@ const POPULAR: { key: RouteKey; eyebrow: string; title: string; text: string }[]
   { key: "Download", eyebrow: "Get the app", title: "Download", text: "Android and desktop apps." },
   { key: "Contact", eyebrow: "Talk to us", title: "Contact", text: "Write to the Busiman team." },
   { key: "FeatureGST", eyebrow: "Feature", title: "Billing and GST", text: "Invoices with CGST, SGST and IGST." },
-  { key: "FeatureAttendance", eyebrow: "Feature", title: "Attendance", text: "Phone, Wi-Fi and fingerprint check-in." },
+  { key: "FeatureAttendance", eyebrow: "Feature", title: "Attendance", text: "Phone, desktop and fingerprint check-in." },
   { key: "Tool", eyebrow: "Free tools", title: "Free tools", text: "Start with the GST calculator." },
 ];
 

@@ -33,7 +33,7 @@ graph TD
 
 **ADR-3: Server components by default; client components only for interaction.** Status: accepted. Tools, glossary search, site search and the mobile menu are the only `"use client"` files. Everything else ships as static HTML. Alternative: SPA-style client rendering, rejected because AI crawlers often do not run JavaScript.
 
-**ADR-4: No invented endpoints.** Status: accepted. Contact, demo, login and signup have no backend in this repo. Forms degrade to `mailto:` and links to the real apps. No page pretends to submit data. Revisit when an API exists.
+**ADR-4: No invented endpoints.** Status: accepted, updated. The contact and demo forms (`components/company/MailtoForm.tsx`) post to `app/api/lead/route.ts`, which forwards them to the Busiman API (`/api/v1/public/leads`, base URL from `LEAD_API_BASE_URL` or `SERVICE_API_BASE_URL`). If that call fails or the base URL is not set, the form falls back to a `mailto:` link, so a submission is never silently lost. Signup and login link to the real apps (signup builds a `mailto:`). No page pretends to submit data.
 
 **ADR-5: One routing table.** Status: accepted. `lib/routes.ts` maps each design page to its URL. The live URL `/features/field-service-management` is kept (not renamed to `service-management`) for SEO continuity. Privacy lives at `/privacy-policy`.
 

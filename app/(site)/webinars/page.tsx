@@ -20,7 +20,7 @@ const MODS: { title: string; body: string; link: RouteKey }[] = [
   { title: "Billing and GST", body: "Sales, quotations, returns and customer dues.", link: "FeatureGST" },
   { title: "Inventory", body: "Batches, barcode scan, stock counts and kits.", link: "Inventory" },
   { title: "Purchases", body: "Purchase orders, receiving and the supplier master.", link: "Purchases" },
-  { title: "Attendance and shifts", body: "Phone, Wi-Fi and fingerprint gate check-in.", link: "FeatureAttendance" },
+  { title: "Attendance and shifts", body: "Phone, desktop and fingerprint gate check-in.", link: "FeatureAttendance" },
   { title: "Payroll", body: "Payslips, advances and field cash floats.", link: "Payroll" },
   { title: "Service and repairs", body: "Service reports, parts requests and payments.", link: "ServiceMgmt" },
   { title: "Calling", body: "Calls on your company number inside the app.", link: "Calling" },

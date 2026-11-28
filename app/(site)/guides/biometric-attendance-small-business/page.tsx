@@ -35,7 +35,7 @@ const sections: GuideSection[] = [
     blocks: [
       {
         t: "p",
-        text: "Put a gate device where everyone passes at the start and end of the day, at hand height and out of direct sun. Make sure there is power and, for Wi-Fi check-in, a signal that reaches the door.",
+        text: "Put a gate device where everyone passes at the start and end of the day, at hand height and out of direct sun. Make sure there is power and a Wi-Fi signal that reaches the door, because the device needs the internet to send punches.",
       },
       {
         t: "ul",
@@ -144,7 +144,7 @@ export default function Page() {
           href: r("FeatureAttendance"),
           kind: "Feature",
           title: "Attendance with a fingerprint gate",
-          text: "How the device, phone and Wi-Fi methods work.",
+          text: "How the gate device, phone and desktop methods work.",
         },
         { href: r("Payroll"), kind: "Feature", title: "Payroll from real punches", text: "Payslips, advances and overtime in one place." },
         { href: r("Tool"), kind: "Free tool", title: "GST calculator", text: "Add or remove GST and see the tax split." },

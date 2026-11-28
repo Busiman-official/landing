@@ -1,6 +1,6 @@
 ---
 title: "Install on Mobile"
-description: "Download and install the Busiman mobile app on Android or iOS."
+description: "Download and install the Busiman mobile app on Android."
 status: "partial"
 platform: "mobile"
 ---
@@ -11,10 +11,10 @@ The mobile app carries Attendance, Call Management, Inventory scanning, and Serv
 
 Go to the [Busiman downloads section](/#download) and pick your platform.
 
-- **Android** — installs as an APK, or from the Play Store once your company has published there.
-- **iOS** — from the App Store once available for your company; ask your admin if this isn't live yet.
+- **Android** — installs from Google Play (or from the installer the Busiman team gives you).
+- **iOS** — there is no iPhone version yet.
 
-> **Note:** Sales and Purchases aren't on mobile yet — both are desktop-only for now. Everything else in this guide is available on the phone in your pocket.
+> **Note:** Sales and Purchases are available on mobile as well as on the desktop app.
 
 ## Permissions the app asks for
 

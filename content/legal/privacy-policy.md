@@ -133,7 +133,7 @@ We share information only with service providers that help us run Busiman, and o
 | Amazon Web Services (AWS), Mumbai region | Hosting the Busiman servers and database, storing files (logos, product images, photos, attachments and quotation PDFs) and sending verification emails |
 | Cloudflare | Routing and protecting traffic to the Busiman servers |
 | Fast2SMS | Sending one-time codes by SMS (it sees your phone number and the code) |
-| Cashfree and Paytm | Processing online payments, where your business uses them. They handle card and UPI details; we never see or store them |
+| Razorpay | Processing online payments, where your business uses them. They handle card and UPI details; we never see or store them |
 | Google Firebase Cloud Messaging | Delivering notifications to your phone |
 | Expo | Delivering mobile app updates |
 | GitHub | Delivering desktop app updates |

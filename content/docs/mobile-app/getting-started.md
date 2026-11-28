@@ -7,7 +7,7 @@ platform: "mobile"
 
 ## Quick start
 
-1. Install Busiman on your Android or iOS phone.
+1. Install Busiman on your Android phone from Google Play. (There is no iPhone version yet.)
 2. Open the app and type your 10-digit mobile number.
 3. Tap **Continue**.
 4. Type your password and tap **Log in**.

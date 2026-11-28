@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `# Busiman
 
-> Busiman is an all-in-one business management app for Indian shops, teams and workshops. It covers GST billing, inventory, purchases, attendance (phone, Wi-Fi and a fingerprint gate device), payroll, service reports, outsourcing orders, calling and an online store, in one record.
+> Busiman is an all-in-one business management app for Indian shops, teams and workshops. It covers GST billing, inventory, purchases, attendance (phone, desktop on the office network, fingerprint gate device, and a face kiosk in early access), payroll, service reports, outsourcing orders, calling and an online store, in one record.
 
 ## Facts
 - Website: ${SITE_URL}
@@ -24,7 +24,7 @@ export function GET() {
 ${link("Billing and GST", ROUTES.FeatureGST, "sales, quotations, orders, returns, customer dues")}
 ${link("Inventory", ROUTES.Inventory, "batches, barcodes, locations, serial stock counts")}
 ${link("Purchases and suppliers", ROUTES.Purchases, "purchase orders, receiving, returns")}
-${link("Attendance", ROUTES.FeatureAttendance, "phone check-in, Wi-Fi and fingerprint gate device")}
+${link("Attendance", ROUTES.FeatureAttendance, "phone check-in with approval, desktop network check-in, fingerprint gate, face kiosk (early access) and Attendance Officer")}
 ${link("Shifts and overtime", ROUTES.FeatShifts, "rosters, change requests, overtime")}
 ${link("Payroll", ROUTES.Payroll, "payslips from attendance, advances, field cash floats")}
 ${link("Service and repairs", ROUTES.ServiceMgmt, "service reports, parts approval, customer signature")}

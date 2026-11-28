@@ -22,6 +22,10 @@ const FAQ = [
     a: "No. Templates stay on the sensor. The server keeps only which slot belongs to which employee.",
   },
   {
+    q: "What does the face kiosk store?",
+    a: "The face kiosk is in early access. It stores only a numeric face template for each enrolled person, not the enrolment photos. Each photo taken at a punch is kept for 2 days and then deleted, and an Admin can delete a face at any time.",
+  },
+  {
     q: "Can I see who changed something?",
     a: "Yes, for payroll runs, supplier changes and service-job edits. Each has an audit trail.",
   },
