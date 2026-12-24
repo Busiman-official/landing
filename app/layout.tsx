@@ -4,10 +4,14 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import {
   CONTACT_EMAIL,
   CONTACT_PHONE_TEL,
-  GITHUB_ORG_URL,
+  COFOUNDER_LINKEDIN_URL,
+  COFOUNDER_NAME,
+  FOUNDER_LINKEDIN_URL,
+  FOUNDER_NAME,
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
+  SOCIAL_LINKS,
   absoluteUrl,
 } from "@/lib/site";
 import "./globals.css";
@@ -60,7 +64,11 @@ const siteJsonLd = [
     name: SITE_NAME,
     url: SITE_URL,
     logo: absoluteUrl("/images/logo.png"),
-    sameAs: [GITHUB_ORG_URL],
+    sameAs: SOCIAL_LINKS.map((l) => l.url),
+    founder: [
+      { "@type": "Person", name: FOUNDER_NAME, sameAs: [FOUNDER_LINKEDIN_URL] },
+      { "@type": "Person", name: COFOUNDER_NAME, sameAs: [COFOUNDER_LINKEDIN_URL] },
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",

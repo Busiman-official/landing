@@ -75,6 +75,7 @@ export const ROUTES = {
 
   // Company
   About: "/about",
+  Team: "/team",
   Security: "/security",
   Contact: "/contact",
   BookDemo: "/book-demo",

@@ -207,3 +207,13 @@ body:has(details.mnav[open]) .fab{display:none}
 @media (max-width:1060px){.bm .foot a{padding:10px 0}.bm .logo{min-height:44px;min-width:44px}}
 @media (max-width:980px){.bm .split .d1{font-size:clamp(32px,5.6vw,56px)}.bm .split .d2{font-size:clamp(28px,4.4vw,44px)}}
 .bm .foot a.play{display:inline-block;padding:0;line-height:0}
+
+/* Social icon links (components/kit/SocialLinks): navy on light pages, white on the footer */
+.bm .soc{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.bm .soc a,.bm .foot .soc a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border-radius:12px;border:2px solid var(--navy);color:var(--navy);text-decoration:none}
+.bm .soc a:hover{background:var(--navy);color:#fff}
+.bm .soc svg{width:20px;height:20px}
+.bm .foot .soc a{border-color:#1E4568;color:#fff}
+.bm .foot .soc a:hover{border-color:var(--amber);color:var(--amber);background:transparent}
+.bm .card .soc{padding:0;list-style:none}
+.bm .card .soc li{margin:0}

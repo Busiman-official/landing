@@ -3,6 +3,7 @@ import Image from "next/image";
 import { r, type RouteKey } from "@/lib/routes";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { PlayBadge } from "./PlayBadge";
+import { SocialLinks } from "./SocialLinks";
 
 const COLS: { title: string; links: [RouteKey, string][] }[] = [
   {
@@ -53,6 +54,7 @@ const COLS: { title: string; links: [RouteKey, string][] }[] = [
     links: [
       ["Contact", "Contact"],
       ["About", "About"],
+      ["Team", "Team"],
       ["Security", "Security"],
       ["Download", "Get the apps"],
       ["Guides", "Guides"],
@@ -114,6 +116,9 @@ export function Footer() {
               </p>
               <div style={{ marginTop: 20 }}>
                 <PlayBadge className="play" height={52} />
+              </div>
+              <div style={{ marginTop: 20 }}>
+                <SocialLinks />
               </div>
             </div>
             {COLS.map((c) => (

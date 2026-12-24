@@ -12,6 +12,7 @@ const TITLES: Record<RouteKey, [title: string, desc: string]> = {
   Contact: ["Contact", "Write to the Busiman team or call 7500673358."],
   BookDemo: ["Book a demo", "Ask the team for a walkthrough of Busiman."],
   About: ["About Busiman", "Who Busiman is for and what it does."],
+  Team: ["Team", "The founders of Busiman and how to reach them."],
   Security: ["Security", "How company data is kept separate and who can see what."],
   FeatureGST: ["Billing and GST", "Invoices with CGST and SGST, or IGST for other-state sales."],
   FeatureAttendance: ["Attendance", "Phone, desktop, fingerprint gate and face kiosk (early access) check-in."],

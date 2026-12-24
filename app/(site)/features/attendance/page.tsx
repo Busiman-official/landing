@@ -169,7 +169,7 @@ export default function AttendancePage() {
             <div className={s.st}><h3>Enrol faces</h3><p>Admin enrols each employee with 4 guided photos, and can replace or delete a face later.</p></div>
           </div>
           <div className="g3">
-            <div className="card"><h3>What is stored</h3><p>Only a numeric face template for each person. The enrolment photos are thrown away.</p></div>
+            <div className="card"><h3>What is stored</h3><p>A numeric face template for each person. The enrolment photos are thrown away. Each check-in photo from the kiosk is kept for up to 2 days, then deleted.</p></div>
             <div className="card"><h3>Punch photos</h3><p>Each photo taken at a punch is kept for 2 days and then deleted. Admin can delete a face at any time.</p></div>
             <div className="card"><h3>Limits</h3><p>Android only. It needs internet and does not punch offline. Only an Admin can set it up.</p></div>
           </div>

@@ -5,6 +5,7 @@ import { Photo } from "@/components/kit/Photo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata, softwareLd } from "@/lib/seo";
 import { r, type RouteKey } from "@/lib/routes";
+import { PLAY_STORE_URL } from "@/lib/store";
 import { HomeDay } from "./HomeDay";
 import { HomeRoles } from "./HomeRoles";
 import s from "./page.module.css";
@@ -81,6 +82,15 @@ function GoogleRating() {
   );
 }
 
+/** Opens the Busiman listing on Google Play in a new tab. Every home-page "get started" button uses it, because sign-up happens inside the app. */
+function DownloadButton({ label, line }: { label: string; line?: boolean }) {
+  return (
+    <a className={`btn ${line ? "btn-line" : "btn-amber"}`} href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
+      {label}
+    </a>
+  );
+}
+
 export default function HomePage() {
   return (
     <>
@@ -94,10 +104,10 @@ export default function HomePage() {
             <h1 className="d1">Bills, staff and calls. All in <span className={`hl ${s.hl}`}>one app.</span></h1>
             <p className="lead">Busiman replaces the paper that runs your floor: the invoice, the punch card, the call log, the job sheet and the payslip. One record, free to start.</p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-              <Link className="btn btn-amber" href={r("Signup")}>Start free</Link>
-              <a className="btn btn-line" href="#day">Try a live day, right here</a>
+              <DownloadButton label="Download on Google Play" />
+              <Link className="btn btn-line" href={r("InvoiceGen")}>Make a free GST invoice</Link>
             </div>
-            <p className="mono" style={{ fontSize: 12, color: "var(--muted)" }}>Sign up with your email.</p>
+            <p className="mono" style={{ fontSize: 12, color: "var(--muted)" }}>Free on Android. Sign up inside the app with your email.</p>
           </div>
 
           <div id="day">
@@ -274,7 +284,7 @@ export default function HomePage() {
               <span className="eyebrow">Free</span>
               <div style={{ fontFamily: displayFont, fontSize: 56, fontWeight: 800, lineHeight: 1 }}>Free</div>
               <p style={{ color: "var(--muted)" }}>Sign up with your email and set up your company.</p>
-              <Link className="btn btn-line" href={r("Signup")}>Start free</Link>
+              <DownloadButton label="Download the app" line />
             </div>
             <div className={s.price} style={{ background: "var(--navy)", color: "#fff", borderColor: "var(--navy)" }}>
               <span className="eyebrow lt">Paid</span>
@@ -304,7 +314,7 @@ export default function HomePage() {
             <h2 className="d1">Put the paper away.</h2>
             <p className="lead">Your invoices, punches and calls on one record, from the first day.</p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-              <Link className="btn btn-amber" href={r("Signup")}>Start free</Link>
+              <DownloadButton label="Download the app" />
               <Link className="btn btn-line" href={r("Contact")}>Book a demo</Link>
             </div>
           </div>

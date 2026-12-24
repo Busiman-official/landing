@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-updated: "2026-11-11"
+updated: "2026-12-07"
 summary: How Busiman collects, uses, stores and protects information when you use the Busiman website, mobile app, desktop app and attendance gate.
 ---
 
@@ -8,7 +8,7 @@ This policy explains what information Busiman collects, why we collect it, who w
 
 - the Busiman mobile app for Android and iOS
 - the Busiman desktop app for Windows and macOS
-- the Busiman attendance gate and fingerprint sensor
+- the Busiman attendance gate, fingerprint sensor and face kiosk
 - this website, [busiman.org](https://www.busiman.org), including shared service report links
 
 It does not cover websites or apps that other businesses build or run, even if they use Busiman behind the scenes.
@@ -70,6 +70,18 @@ If your business uses the Busiman fingerprint gate:
 - When an employee is removed, their fingerprints are deleted from the gate first.
 
 Your fingerprint is not enrolled without your consent. You can ask your business to remove it at any time.
+
+### Face attendance
+
+If your business uses face attendance (the Busiman face kiosk):
+
+- Your business's admin **enrols your face only with your consent**. You are shown a consent message and must agree before the admin can save it.
+- To enrol, the admin takes **6 guided photos** of you. **These photos are not kept.** Busiman keeps only a **face template**: a list of numbers made from the photos. It cannot be turned back into a picture of you. The template is stored in your business's own separate database.
+- At the face kiosk, **a photo of every check is kept for up to 2 days** to settle any dispute. This includes faces that were not recognised. After 2 days the photo is **deleted automatically**.
+- Your face template is **deleted when you are removed from the company or marked inactive**, or when you ask. Your business admin can also delete it at any time.
+- Your face is used **only to record attendance**. We never use it for advertising and we do not share it with anyone, except the cloud services needed to run Busiman (we use AWS, listed below).
+
+To withdraw your consent or ask for your face data to be deleted, tell your business admin or write to us at [team@busiman.org](mailto:team@busiman.org).
 
 ### Business information
 
@@ -162,7 +174,7 @@ On your devices:
 ## How long we keep information
 
 - **Business information** is kept while your business uses Busiman, or until your business deletes it.
-- When an admin **removes an employee**, that person's account, sessions, activity log, fingerprints and phone extension are deleted.
+- When an admin **removes an employee**, that person's account, sessions, activity log, fingerprints, face template and phone extension are deleted. Kiosk check photos are deleted automatically after 2 days.
 - When a business **deletes its company account**, all of its information is deleted from our live systems. Copies may remain in backups for some time.
 - **One-time codes** delete themselves shortly after they expire. **Sign-in sessions** delete themselves when they expire.
 
@@ -183,7 +195,7 @@ Under India's Digital Personal Data Protection Act, 2023, you have the right to:
 - **know** what personal information we hold about you and how it is used
 - **correct or update** information that is wrong or incomplete
 - **erase** information that is no longer needed
-- **withdraw consent**, for example for fingerprint attendance
+- **withdraw consent**, for example for fingerprint or face attendance
 - **have a grievance addressed**
 - **nominate** someone to use these rights for you if you die or cannot act
 

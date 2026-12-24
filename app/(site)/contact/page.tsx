@@ -6,7 +6,8 @@ import { MailtoForm, type MailtoField } from "@/components/company/MailtoForm";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { r } from "@/lib/routes";
 import { pageMetadata, webPageLd } from "@/lib/seo";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { SocialLinks } from "@/components/kit/SocialLinks";
+import { CONTACT_EMAIL, FOUNDER_PHONE_DISPLAY, FOUNDER_PHONE_TEL } from "@/lib/site";
 import s from "./page.module.css";
 
 const PATH = "/contact";
@@ -129,6 +130,8 @@ export default function ContactPage() {
                   <div>
                     <b>Phone</b>
                     <a href="tel:7500673358">7500673358</a>
+                    <br />
+                    <a href={`tel:${FOUNDER_PHONE_TEL}`}>{FOUNDER_PHONE_DISPLAY}</a>
                   </div>
                 </div>
                 <div className={s.way}>
@@ -141,6 +144,20 @@ export default function ContactPage() {
                   <div>
                     <b>Website</b>
                     <Link href={r("Home")}>www.busiman.org</Link>
+                  </div>
+                </div>
+                <div className={s.way}>
+                  <span className={s.ic} aria-hidden="true">
+                    <svg {...svgProps}>
+                      <circle cx="18" cy="5" r="3" />
+                      <circle cx="6" cy="12" r="3" />
+                      <circle cx="18" cy="19" r="3" />
+                      <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98" />
+                    </svg>
+                  </span>
+                  <div>
+                    <b>Follow us</b>
+                    <SocialLinks />
                   </div>
                 </div>
               </div>

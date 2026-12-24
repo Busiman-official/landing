@@ -15,14 +15,15 @@ Only an Admin can set up a kiosk.
 
 1. **Create the kiosk.** An Admin creates a kiosk in the app. It gets an ID and a one-time password.
 2. **Approve the phone.** On the spare phone, sign in with **Use as attendance kiosk**. The Admin then approves that exact phone. The phone then shows only a full-screen camera.
-3. **Enrol faces.** The Admin enrols each employee with 4 guided photos. Admin can replace or delete a face later.
+3. **Enrol faces.** The Admin enrols each employee with 6 guided photos. Admin can replace or delete a face later.
 
 Admin chooses Hindi or English for the spoken and written result on each kiosk.
 
 ## What is stored
 
-- **A numeric face template only.** After enrolment, the photos are thrown away. Busiman keeps 4 sets of numbers per person, until an Admin deletes them.
-- **Punch photos are kept for 2 days**, then deleted automatically.
+- **A numeric face template only.** After enrolment, the photos are thrown away. Busiman keeps 6 sets of numbers per person, until an Admin deletes them or the person is removed or made inactive.
+- **Check-in photos from the kiosk are kept for up to 2 days** to settle any dispute, then deleted automatically.
+- **The face data is deleted** when the employee is removed from the company, or when they ask.
 - **An Admin can delete a face at any time.**
 - Employees have no screen of their own for viewing or deleting face data. Ask your Admin.
 

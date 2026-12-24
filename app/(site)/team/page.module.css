@@ -1,0 +1,6 @@
+:global(.bm) .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:start;background:#fff;border:2px solid var(--ink);border-radius:20px;padding:40px;box-shadow:6px 6px 0 var(--ink);max-width:960px}
+:global(.bm) .photo{width:220px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:28px;background:var(--amber);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+:global(.bm) .tags{display:flex;flex-wrap:wrap;gap:8px}
+:global(.bm) .bio{font-size:18px;color:var(--muted);max-width:620px}
+:global(.bm) .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+@media (max-width:760px){:global(.bm) .card{grid-template-columns:minmax(0,1fr);gap:24px;padding:26px;box-shadow:4px 4px 0 var(--ink)}:global(.bm) .photo{width:132px;border-radius:20px}:global(.bm) .actions .btn{width:100%}}
